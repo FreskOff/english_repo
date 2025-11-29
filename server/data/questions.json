@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "topic": "Present Simple",
+    "question": "Which sentence is correct?",
+    "options": ["She don't like apples.", "She doesn't like apples.", "She not likes apples."],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "topic": "Past Simple",
+    "question": "What is the past form of 'buy'?",
+    "options": ["buyed", "bought", "buying"],
+    "correctIndex": 1
+  },
+  {
+    "id": 3,
+    "topic": "Articles",
+    "question": "I saw ___ elephant at the zoo.",
+    "options": ["a", "an", "the"],
+    "correctIndex": 1
+  },
+  {
+    "id": 4,
+    "topic": "Conditionals",
+    "question": "If it rains, we ___ inside.",
+    "options": ["will stay", "stayed", "staying"],
+    "correctIndex": 0
+  },
+  {
+    "id": 5,
+    "topic": "Adjectives",
+    "question": "This book is ___ than that one.",
+    "options": ["more interesting", "interestinger", "most interesting"],
+    "correctIndex": 0
+  },
+  {
+    "id": 6,
+    "topic": "Prepositions",
+    "question": "The cat is ___ the table.",
+    "options": ["in", "on", "at"],
+    "correctIndex": 1
+  },
+  {
+    "id": 7,
+    "topic": "Modals",
+    "question": "You ___ smoke here. It's forbidden.",
+    "options": ["mustn't", "don't have to", "shouldn't"],
+    "correctIndex": 0
+  },
+  {
+      "id": 8,
+      "topic": "Present Perfect",
+      "question": "I ___ to Paris twice.",
+      "options": ["have been", "has been", "was"],
+      "correctIndex": 0
+  },
+  {
+      "id": 9,
+      "topic": "Gerunds",
+      "question": "I enjoy ___ movies.",
+      "options": ["watch", "to watch", "watching"],
+      "correctIndex": 2
+  },
+  {
+      "id": 10,
+      "topic": "Passive Voice",
+      "question": "The cake ___ by Mary.",
+      "options": ["was made", "made", "has made"],
+      "correctIndex": 0
+  }
+]

@@ -1,0 +1,47 @@
+// Standard Monopoly Board Structure adjusted for 10 players if needed (standard is fine)
+// 40 spaces: 0-39
+
+const PROPERTIES = [
+  { id: 0, type: 'GO', name: 'GO' },
+  { id: 1, type: 'PROPERTY', name: 'Present Simple', group: 'brown', price: 60, rent: [2, 10, 30, 90, 160, 250] },
+  { id: 2, type: 'COMMUNITY', name: 'Community Chest' },
+  { id: 3, type: 'PROPERTY', name: 'Past Simple', group: 'brown', price: 60, rent: [4, 20, 60, 180, 320, 450] },
+  { id: 4, type: 'TAX', name: 'Income Tax', amount: 200 },
+  { id: 5, type: 'RAILROAD', name: 'Reading Railroad', price: 200 },
+  { id: 6, type: 'PROPERTY', name: 'Future Simple', group: 'lightblue', price: 100, rent: [6, 30, 90, 270, 400, 550] },
+  { id: 7, type: 'CHANCE', name: 'Chance' },
+  { id: 8, type: 'PROPERTY', name: 'Present Continuous', group: 'lightblue', price: 100, rent: [6, 30, 90, 270, 400, 550] },
+  { id: 9, type: 'PROPERTY', name: 'Past Continuous', group: 'lightblue', price: 120, rent: [8, 40, 100, 300, 450, 600] },
+  { id: 10, type: 'JAIL', name: 'Jail' },
+  { id: 11, type: 'PROPERTY', name: 'Adjectives', group: 'pink', price: 140, rent: [10, 50, 150, 450, 625, 750] },
+  { id: 12, type: 'UTILITY', name: 'Electric Company', price: 150 },
+  { id: 13, type: 'PROPERTY', name: 'Adverbs', group: 'pink', price: 140, rent: [10, 50, 150, 450, 625, 750] },
+  { id: 14, type: 'PROPERTY', name: 'Articles', group: 'pink', price: 160, rent: [12, 60, 180, 500, 700, 900] },
+  { id: 15, type: 'RAILROAD', name: 'Pennsylvania Railroad', price: 200 },
+  { id: 16, type: 'PROPERTY', name: 'Present Perfect', group: 'orange', price: 180, rent: [14, 70, 200, 550, 750, 950] },
+  { id: 17, type: 'COMMUNITY', name: 'Community Chest' },
+  { id: 18, type: 'PROPERTY', name: 'Past Perfect', group: 'orange', price: 180, rent: [14, 70, 200, 550, 750, 950] },
+  { id: 19, type: 'PROPERTY', name: 'Future Perfect', group: 'orange', price: 200, rent: [16, 80, 220, 600, 800, 1000] },
+  { id: 20, type: 'PARKING', name: 'Free Parking' },
+  { id: 21, type: 'PROPERTY', name: 'Conditionals 0 & 1', group: 'red', price: 220, rent: [18, 90, 250, 700, 875, 1050] },
+  { id: 22, type: 'CHANCE', name: 'Chance' },
+  { id: 23, type: 'PROPERTY', name: 'Conditionals 2 & 3', group: 'red', price: 220, rent: [18, 90, 250, 700, 875, 1050] },
+  { id: 24, type: 'PROPERTY', name: 'Mixed Conditionals', group: 'red', price: 240, rent: [20, 100, 300, 750, 925, 1100] },
+  { id: 25, type: 'RAILROAD', name: 'B. & O. Railroad', price: 200 },
+  { id: 26, type: 'PROPERTY', name: 'Gerunds', group: 'yellow', price: 260, rent: [22, 110, 330, 800, 975, 1150] },
+  { id: 27, type: 'PROPERTY', name: 'Infinitives', group: 'yellow', price: 260, rent: [22, 110, 330, 800, 975, 1150] },
+  { id: 28, type: 'UTILITY', name: 'Water Works', price: 150 },
+  { id: 29, type: 'PROPERTY', name: 'Modals', group: 'yellow', price: 280, rent: [24, 120, 360, 850, 1025, 1200] },
+  { id: 30, type: 'GOTOJAIL', name: 'Go To Jail' },
+  { id: 31, type: 'PROPERTY', name: 'Passive Voice', group: 'green', price: 300, rent: [26, 130, 390, 900, 1100, 1275] },
+  { id: 32, type: 'PROPERTY', name: 'Reported Speech', group: 'green', price: 300, rent: [26, 130, 390, 900, 1100, 1275] },
+  { id: 33, type: 'COMMUNITY', name: 'Community Chest' },
+  { id: 34, type: 'PROPERTY', name: 'Relative Clauses', group: 'green', price: 320, rent: [28, 150, 450, 1000, 1200, 1400] },
+  { id: 35, type: 'RAILROAD', name: 'Short Line', price: 200 },
+  { id: 36, type: 'CHANCE', name: 'Chance' },
+  { id: 37, type: 'PROPERTY', name: 'Prepositions', group: 'darkblue', price: 350, rent: [35, 175, 500, 1100, 1300, 1500] },
+  { id: 38, type: 'TAX', name: 'Luxury Tax', amount: 100 },
+  { id: 39, type: 'PROPERTY', name: 'Phrasal Verbs', group: 'darkblue', price: 400, rent: [50, 200, 600, 1400, 1700, 2000] }
+];
+
+module.exports = PROPERTIES;
